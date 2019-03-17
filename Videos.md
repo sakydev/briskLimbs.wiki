@@ -1,4 +1,4 @@
-Videos class usage and examples
+Videos class is responsible for all major video related operations. This includes uploading, inserting, updating, deleting among many others. This page lists all available methods of Videos class along with examples.
 
 - [initialize](#initialize)
 - [column](#column)
