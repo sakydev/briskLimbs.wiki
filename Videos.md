@@ -238,15 +238,47 @@ An array of data consisting of fields requested only.
 Update a single field of single video
 
 ##### Parameters
+###### [string] $field
+Field to be updated
+
+###### [mixed] $value 
+New value to set
+
+###### [mixed] $identiferValue 
+Value to search video by
+
+###### [string] $identifier [optional]
+Column to search against. If false then function will consider it  vkey.
+
 ##### Returns
+Boolean depending on how update query went.
+
 ##### Examples
+```
+```
 
 ### setFieldBulk
-update a single field of multiple videos
+Update a single field of multiple videos
 
 ##### Parameters
+###### [string] $field
+Field to be updated
+
+###### [mixed] $value 
+New value to set
+
+###### [array] $identifierValueArray
+Value list to search video by
+
+###### [string] $identifier [optional]
+Column to search against. If false then function will consider it vkey.
+
 ##### Returns
+Boolean depending on how update query went.
+
 ##### Examples
+```
+```
 
 ### setFields
 update multiple fields of single video
