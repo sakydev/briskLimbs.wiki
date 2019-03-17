@@ -17,94 +17,107 @@ Video
 Fetches initial video data for video and makes other methods available
 
 ##### Returns
+An array consisting of all available fields for video
+
 ##### Examples
 ```
+$video = new Video(122); // 122 is ID
+$video->fetch(); // now all other methods are ready to be used
 ```
 
 ### title
 Get video title
 
-##### Returns
 ##### Examples
 ```
+$video->title();
 ```
 
 ### uploaderName
 Get video uploader name
 
-##### Returns
 ##### Examples
 ```
+$video->uploaderName();
 ```
 
 ### duration
 Get video duration seconds
 
-##### Returns
 ##### Examples
 ```
+$video->duration();
 ```
 
 ### prettyDuration
 Get video duration in human readable format
 
 ##### Returns
+Video duration in 00:00:00 format
+
 ##### Examples
 ```
+$video->prettyDuration(); // 72 seconds == 01:12
 ```
 
 ### filename
 Get video filename
 
-##### Returns
 ##### Examples
 ```
+$video->filename();
 ```
 
 ### date
 Get video upload date
 
-##### Returns
 ##### Examples
 ```
+$video->date();
 ```
 
 ### directory
 Get video directory in Y/m/d format
 
-##### Returns
 ##### Examples
 ```
+$video->directory();
 ```
 
 ### comments
 Get total comments count
 
-##### Returns
 ##### Examples
 ```
+$video->comments();
 ```
 
 ### scope
 Get video scope
 
-##### Returns
 ##### Examples
 ```
+$video->scope();
 ```
 
 ### isPublic
 Check if video is public
 
 ##### Returns
+Boolean
+
 ##### Examples
 ```
+$video->isPublic();
 ```
 
 ### isPrivate
 Get if video is private
 
 ##### Returns
+Boolean
+
 ##### Examples
 ```
+$video->isPrivate();
 ```
