@@ -77,9 +77,17 @@ Videos class usage and examples
 - [setComments](#setComments)
 
 ### initialize($database)
-##### Parameters
-##### Examples
+Thus method creates required variables and makes things ready for all other parameters. This is a required method when creating new Videos() object.
 
+##### Parameters
+###### $database [optional]
+You can pass already initialized Database object or functional will automatically try to use global object.
+
+##### Examples
+```
+$videos = new Videos();
+$videos->intialize();
+```
 ### column($identifier)
 ##### Parameters
 ##### Examples
