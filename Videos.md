@@ -284,155 +284,318 @@ Boolean depending on how update query went.
 update multiple fields of single video
 
 ##### Parameters
+###### [array] $fieldValueArray
+An assoc. array of field => value to update
+
+###### [mixed] $identiferValue
+Value to search video by
+
+###### [string] $identifier [optional]
+Column to search values against. If false then function will consider it vkey.
+
 ##### Returns
+Boolean depending on status of update.
+
 ##### Examples
+```
+```
 
 ### setFieldsBulk
 update multiple columns of multiple videos
 
 ##### Parameters
+###### [array] $fieldValueArray
+An assoc. array of field => value to update
+
+###### [mixed] $identiferValueArray
+List of values to search videos by
+
+###### [string] $identifier [optional]
+Column to search values against. If false then function will consider it vkey.
+
 ##### Returns
+Boolean depending on status of update.
+
 ##### Examples
+```
+```
 
 ### getById
 Get all fields of video by id
 
 ##### Parameters
+###### [integer] $id
+ID to search video by
+
 ##### Returns
+An array consisting of all columns for matching video.
+
 ##### Examples
+```
+```
 
 ### getByKey
 Get all fields of video by key
 
 ##### Parameters
+###### [integer] $vkey
+vkey to search video by
+
 ##### Returns
+An array consisting of all columns for matching video.
+
 ##### Examples
+```
+```
 
 ### getByFilename
 Get all fields of video by filename
 
 ##### Parameters
+###### [integer] $filename
+Filename to search video by
+
 ##### Returns
+An array consisting of all columns for matching video.
+
 ##### Examples
+```
+```
 
 ### getId
 Get ID of video
 
 ##### Parameters
+###### [string] $identifier
+vkey of video to fetch
+
 ##### Returns
+ID for matching video
+
 ##### Examples
+```
+```
 
 ### getKey
 Get key of video
 
 ##### Parameters
-##### Returns
-##### Examples
+###### [string] $identifier
+ID of video to fetch
 
+##### Returns
+vkey for matching video
+
+##### Examples
+```
+```
 ### getFilename
 Get Filename of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Filename for matching video
+
 ##### Examples
+```
+```
 
 ### getUploaderId
 Get video uploader's ID
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Video uploader's ID for matching video
+
 ##### Examples
+```
+```
 
 ### getUploaderName
 Get video uploader's name
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Video uploader's name for matching video
+
 ##### Examples
+```
+```
 
 ### getDate
 Get publish date of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+The publish date for matching video
+
 ##### Examples
+```
+```
 
 ### getTitle
 Get title of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+The title for matching video
+
 ##### Examples
+```
+```
 
 ### getDescription
 Get description of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Description for matching video
+
 ##### Examples
+```
+```
 
 ### getScope
 Get scope of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Scope for matching video
+
 ##### Examples
+```
+```
 
 ### getFeatured
 Get featured status of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Featured status for matching video
+
 ##### Examples
+```
+```
 
 ### getStatus
 Get processing status of video
 
 ##### Parameters
-##### Returns
-##### Examples
+###### [string] $identifier
+ID or vkey of video to fetch
 
+##### Returns
+Processing status for matching video
+
+##### Examples
+```
+```
 ### getQualities
 Get qualities of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+List of available qualities for matching video
+
 ##### Examples
+```
+```
 
 ### getDuration
 Get duration of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Duration for matching video
+
 ##### Examples
+```
+```
 
 ### getThumbnailsCount
 Get thumbnails count of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Total thumbnails count for matching video
+
 ##### Examples
+```
+```
 
 ### getViews
 Get total views of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+Total views count for matching video
+
 ##### Examples
+```
+```
 
 ### getComments
 Get total comments of video
 
 ##### Parameters
-##### Returns
-##### Examples
+###### [string] $identifier
+ID or vkey of video to fetch
 
+##### Returns
+Total comments count for matching video
+
+##### Examples
+```
+```
 ### getState
 Get state of video
 
 ##### Parameters
+###### [string] $identifier
+ID or vkey of video to fetch
+
 ##### Returns
+State for matching video
+
 ##### Examples
+```
+```
 
 ### list
 List videos matching several dynamic parameters
