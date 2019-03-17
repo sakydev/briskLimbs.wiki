@@ -1,7 +1,7 @@
 Errors is a tiny class for globally managing errors in BriskLimbs.
 
 - [add](#add)
-- collect(#collect)
+- [collect](#collect)
 
 ### add 
 Add a new error message
