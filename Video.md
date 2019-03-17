@@ -1,4 +1,4 @@
-Video
+Video class extends Videos class and is basically a wrapper to make it easier to interact with a single video. All methods except fetch() return data from already fetched array.
 
 - [fetch](#fetch)
 - [title](#title)
