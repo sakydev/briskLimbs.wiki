@@ -9,16 +9,26 @@ Conversion class is responsible for all media processing. This includes video in
 - [remove](#remove)
 
 ### details
-Extract video details
+Extracts video details
 
 ##### Parameters
+###### [string] $path
+Direct path of video file
+
+###### [boolean] $jsonDecode [optional]
+Decodes extracted json before returning
+
 ##### Returns
+Raw JSON or an array of extracted media data
+
 ##### Examples
 ```
+$conversion = new Conversion($filename, $directory, $path, $logs);
+$conversion->details($this->path, true);
 ```
 
 ### duration
-Extract video duration
+Extracts video duration
 
 ##### Parameters
 ##### Returns
@@ -54,7 +64,7 @@ Handles main process of video conversion. This function extracts video details, 
 ```
 
 ### remove
-Remove a file 
+Removes a file 
 
 ##### Parameters
 ##### Returns
