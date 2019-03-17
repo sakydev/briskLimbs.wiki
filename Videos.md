@@ -601,106 +601,258 @@ State for matching video
 List videos matching several dynamic parameters
 
 ##### Parameters
+###### [array] $parameters
+An array of parameters to match videos against. This array can contain any of columns from 'videos' table. You can select values using =, >, >=, < or <= to have more control. 
+
 ##### Returns
+An array consisting of videos that matched pattern after $limit was applied.
+
 ##### Examples
+```
+```
 
 ### listTrending
 List most viewed videos since start
 
 ##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listFresh
 List most recent videos
 
 ##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listByState
 List most videos by specific state
 
 ##### Parameters
+###### [string] $state
+State of video to fetch. Options for this are active, inactive or disabled
+
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listActive
 List videos by active state
 
 ##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listInactive
 List videos by inactive state
 
 ##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listByStatus
 List videos by processing status
 
 ##### Parameters
-##### Returns
-##### Examples
+###### [string] $status
+Conversion status of video to fetch. Options for this are pending, successful or failed.
 
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
+##### Returns
+An array of videos matching parameters.
+
+##### Examples
+```
+```
 ### listSuccessful
 List successfully processed videos
 
 ##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listPending
 List videos that are pending processing
 
-##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listFailed
 List most videos that failed during processing
 
-##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listByScope
-List most by a specific scope
+List by a specific scope
 
 ##### Parameters
+###### [string] $status
+Conversion status of video to fetch. Options for this are pending, successful or failed.
+
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listPublic
 List public videos
 
-##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listPrivate
 List private videos
 
-##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listUnlist
 List unlisted videos
 
-##### Parameters
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### listByUploader
 List videos by specific uploader
 
-##### Parameters
+###### [string] $uploader
+Uploader's name or user ID
+
+###### [mixed] $limit
+Number or MySQL style limit
+
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of videos matching parameters.
+
 ##### Examples
+```
+```
 
 ### count
 Count total videos matching parameters
