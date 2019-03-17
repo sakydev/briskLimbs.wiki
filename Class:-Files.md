@@ -13,41 +13,115 @@ Files is the core class for interacting with physical video files.
 
 
 ### getDefault
-##### Returns
-##### Example
+Get default file URL
 
-### get
 ##### Returns
+String url
+
 ##### Example
+```
+$filename = '247JA_k214';
+$directory = '2019/03/11';
+$url = true;
+
+$files = new Files($filename, $directory, $url);
+$files->getDefault(); 
+```
+### get
+Get all files for given video
+
+##### Parameters
+###### [string] $path [optional]
+Direct path to scan for files
+
+##### Returns
+An array with matching file paths
+
+##### Example
+```
+$files->get();
+```
 
 ### count
-##### Returns
-##### Example
+Count total files found for a video
 
+##### Returns
+Integer
+
+##### Example
+```
+$files->count();
+```
 ### size
-##### Returns
-##### Example
+Get total size of found files
 
-### first
 ##### Returns
+Integer size in KB
+
 ##### Example
+```
+$files->size();
+```
+### first
+Get first video file
+
+##### Returns
+String
+
+##### Example
+```
+$files->first();
+```
 
 ### last
-##### Returns
-##### Example
+Get last video file
 
-### highest
 ##### Returns
+String
+
 ##### Example
+```
+$files->last();
+```
+### highest
+Get highest quality video file
+
+##### Returns
+String
+
+##### Example
+```
+$files->highest();
+```
 
 ### lowest
-##### Returns
-##### Example
+Get lowest quality video file
 
-### time
 ##### Returns
+String
+
 ##### Example
+```
+$files->lowest();
+```
+### time
+Get last modified time of files
+
+##### Returns
+Integer timestamp
+
+##### Example
+```
+$files->time();
+```
 
 ### delete
+Delete all files for a video
+
 ##### Returns
+Boolean
+
 ##### Example
+```
+$files->delete();
+```
