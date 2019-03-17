@@ -75,3 +75,299 @@ Videos class usage and examples
 - [update](#update)
 - [setViews](#setViews)
 - [setComments](#setComments)
+
+### initialize($database)
+##### Parameters
+##### Examples
+
+### column($identifier)
+##### Parameters
+##### Examples
+
+### owns($username, $video)
+##### Parameters
+##### Examples
+
+### exists($fields, $value, $fetch)
+##### Parameters
+##### Examples
+
+### idExists($id)
+##### Parameters
+##### Examples
+
+### keyExists($key)
+##### Parameters
+##### Examples
+
+### filenameExists($filename)
+##### Parameters
+##### Examples
+
+### get($identifier, $type)
+##### Parameters
+##### Examples
+
+### getField($identifier, $field)
+##### Parameters
+##### Examples
+
+### getFields($identifier, $fields)
+##### Parameters
+##### Examples
+
+### setField($field, $value, $identifierValue, $identifier)
+##### Parameters
+##### Examples
+
+### setFieldBulk($field, $value, $identifierValueArray, $identifier)
+##### Parameters
+##### Examples
+
+### setFields($fieldValueArray, $identifierValue, $identifier)
+##### Parameters
+##### Examples
+
+### setFieldsBulk($fieldValueArray, $identifierValueArray, $identifier)
+##### Parameters
+##### Examples
+
+### getById($id)
+##### Parameters
+##### Examples
+
+### getByKey($vKey)
+##### Parameters
+##### Examples
+
+### getByFilename($vKey)
+##### Parameters
+##### Examples
+
+### getId($identifier)
+##### Parameters
+##### Examples
+
+### getKey($identifier)
+##### Parameters
+##### Examples
+
+### getFilename($identifier)
+##### Parameters
+##### Examples
+
+### getUploaderId($identifier)
+##### Parameters
+##### Examples
+
+### getUploaderName($identifier)
+##### Parameters
+##### Examples
+
+### getDate($identifier)
+##### Parameters
+##### Examples
+
+### getTitle($identifier)
+##### Parameters
+##### Examples
+
+### getDescription($identifier)
+##### Parameters
+##### Examples
+
+### getScope($identifier)
+##### Parameters
+##### Examples
+
+### getFeatured($identifier)
+##### Parameters
+##### Examples
+
+### getStatus($identifier)
+##### Parameters
+##### Examples
+
+### getQualities($identifier)
+##### Parameters
+##### Examples
+
+### getDuration($identifier)
+##### Parameters
+##### Examples
+
+### getThumbnailsCount($identifier)
+##### Parameters
+##### Examples
+
+### getViews($identifier)
+##### Parameters
+##### Examples
+
+### getComments($identifier)
+##### Parameters
+##### Examples
+
+### getState($identifier)
+##### Parameters
+##### Examples
+
+### list($parameters)
+##### Parameters
+##### Examples
+
+### listTrending($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listFresh($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listByState($state, $limit, $parameters)
+##### Parameters
+##### Examples
+
+### listActive($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listInactive($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listByStatus($status, $limit, $parameters)
+##### Parameters
+##### Examples
+
+### listSuccessful($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listPending($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listFailed($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listByScope($scope, $limit, $parameters)
+##### Parameters
+##### Examples
+
+### listPublic($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listPrivate($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listUnlist($limit, $parameters)
+##### Parameters
+##### Examples
+
+### listByUploader($uploader, $limit, $parameters)
+##### Parameters
+##### Examples
+
+### count($parameters)
+##### Parameters
+##### Examples
+
+### countActive($parameters)
+##### Parameters
+##### Examples
+
+### countInactive($parameters)
+##### Parameters
+##### Examples
+
+### countSuccessful($parameters)
+##### Parameters
+##### Examples
+
+### countPending($parameters)
+##### Parameters
+##### Examples
+
+### countFailed($parameters)
+##### Parameters
+##### Examples
+
+### validateUpload($fileData)
+##### Parameters
+##### Examples
+
+### validateUpdate($fields)
+##### Parameters
+##### Examples
+
+### validateInsert($fields)
+##### Parameters
+##### Examples
+
+### validatePermissions($video)
+##### Parameters
+##### Examples
+
+### activate($video)
+##### Parameters
+##### Examples
+
+### bulkActivate($videosArray, $identifier)
+##### Parameters
+##### Examples
+
+### deactivate($video)
+##### Parameters
+##### Examples
+
+### bulkDeactivate($videosArray, $identifier)
+##### Parameters
+##### Examples
+
+### feature($video)
+##### Parameters
+##### Examples
+
+### unfeature($video)
+##### Parameters
+##### Examples
+
+### delete($video)
+##### Parameters
+##### Examples
+
+### bulkDelete($videosArray)
+##### Parameters
+##### Examples
+
+### createKey()
+##### Parameters
+##### Examples
+
+### createFilename()
+##### Parameters
+##### Examples
+
+### upload($fileData)
+##### Parameters
+##### Examples
+
+### insert($form)
+##### Parameters
+##### Examples
+
+### update($identifier, $details)
+##### Parameters
+##### Examples
+
+### setViews($video, $views)
+##### Parameters
+##### Examples
+
+### setComments($video, $comments)
+##### Parameters
+##### Examples
