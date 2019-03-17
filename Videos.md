@@ -103,7 +103,7 @@ Returns 'id' or 'vkey' depending on value provided.
 $videos->column(1412); // outputs id
 $videos->column('7v0cw_tPRm'); // outputs vkey
 ```
-### owns($username, $video)
+### owns
 Check if a video is owned by certain user. 
 ##### Parameters
 ###### [string] $username
@@ -117,6 +117,7 @@ This returns boolean value. Please note that all Admin (user with level 1) own a
 
 ##### Examples
 ```
+$videos->owns('stark', 1412);
 $videos->owns('jon', '7v0cw_tPRm');
 ```
 
