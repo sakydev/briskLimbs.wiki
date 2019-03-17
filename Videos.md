@@ -121,357 +121,499 @@ $videos->owns('stark', 1412);
 $videos->owns('jon', '7v0cw_tPRm');
 ```
 
-### exists($fields, $value, $fetch)
+### exists
+Check if a value exists against given columns
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### idExists
+Check if given id exists
 
-### idExists($id)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### keyExists($key)
+### keyExists
+Check if given vkey exists
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### filenameExists
+Check if given filename exists
 
-### filenameExists($filename)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### get($identifier, $type)
+### get
+Get a single video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getField
+Get a single field for a single video
 
-### getField($identifier, $field)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getFields($identifier, $fields)
+### getFields
+Get a multiple fields for a single video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### setField
+Update a single field of single video
 
-### setField($field, $value, $identifierValue, $identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### setFieldBulk($field, $value, $identifierValueArray, $identifier)
+### setFieldBulk
+update a single field of multiple videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### setFields
+update multiple fields of single video
 
-### setFields($fieldValueArray, $identifierValue, $identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### setFieldsBulk($fieldValueArray, $identifierValueArray, $identifier)
+### setFieldsBulk
+update multiple columns of multiple videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getById
+Get all fields of video by id
 
-### getById($id)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getByKey($vKey)
+### getByKey
+Get all fields of video by key
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getByFilename
+Get all fields of video by filename
 
-### getByFilename($vKey)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getId($identifier)
+### getId
+Get ID of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getKey($identifier)
+### getKey
+Get key of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getFilename
+Get Filename of video
 
-### getFilename($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getUploaderId($identifier)
+### getUploaderId
+Get video uploader's ID
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getUploaderName
+Get video uploader's name
 
-### getUploaderName($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getDate($identifier)
+### getDate
+Get publish date of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getTitle
+Get title of video
 
-### getTitle($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getDescription($identifier)
+### getDescription
+Get description of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getScope
+Get scope of video
 
-### getScope($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getFeatured($identifier)
+### getFeatured
+Get featured status of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getStatus($identifier)
+### getStatus
+Get processing status of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getQualities
+Get qualities of video
 
-### getQualities($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getDuration($identifier)
+### getDuration
+Get duration of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getThumbnailsCount
+Get thumbnails count of video
 
-### getThumbnailsCount($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getViews($identifier)
+### getViews
+Get total views of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### getComments
+Get total comments of video
 
-### getComments($identifier)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### getState($identifier)
+### getState
+Get state of video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### list
+List videos matching several dynamic parameters
 
-### list($parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listTrending($limit, $parameters)
+### listTrending
+List most viewed videos since start
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listFresh($limit, $parameters)
+### listFresh
+List most recent videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### listByState
+List most videos by specific state
 
-### listByState($state, $limit, $parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listActive($limit, $parameters)
+### listActive
+List videos by active state
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### listInactive
+List videos by inactive state
 
-### listInactive($limit, $parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listByStatus($status, $limit, $parameters)
+### listByStatus
+List videos by processing status
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### listSuccessful
+List successfully processed videos
 
-### listSuccessful($limit, $parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listPending($limit, $parameters)
+### listPending
+List videos that are pending processing
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### listFailed
+List most videos that failed during processing
 
-### listFailed($limit, $parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listByScope($scope, $limit, $parameters)
+### listByScope
+List most by a specific scope
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listPublic($limit, $parameters)
+### listPublic
+List public videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### listPrivate
+List private videos
 
-### listPrivate($limit, $parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### listUnlist($limit, $parameters)
+### listUnlist
+List unlisted videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### listByUploader
+List videos by specific uploader
 
-### listByUploader($uploader, $limit, $parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### count($parameters)
+### count
+Count total videos matching parameters
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### countActive
+Count total active videos
 
-### countActive($parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### countInactive($parameters)
+### countInactive
+Count total inactive videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### countSuccessful
+Count total successful videos
 
-### countSuccessful($parameters)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### countPending($parameters)
+### countPending
+Count total pending videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### countFailed($parameters)
+### countFailed
+Count total failed videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### validateUpload
+Validate video upload data before moving into processing queue
 
-### validateUpload($fileData)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### validateUpdate($fields)
+### validateUpdate
+Validate fields before updating video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### validateInsert
+Validate form before inserting video
 
-### validateInsert($fields)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### validatePermissions($video)
+### validatePermissions
+Validate permissions of user requesting changes to video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### activate
+Set video state to activve
 
-### activate($video)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### bulkActivate($videosArray, $identifier)
+### bulkActivate
+Set video state to active for multiple videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### deactivate
+Set video state to inactive
 
-### deactivate($video)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### bulkDeactivate($videosArray, $identifier)
+### bulkDeactivate
+Set video state to inactive for multiple videos
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### feature($video)
+### feature
+Set video to featured
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### unfeature
+Remove video from featured
 
-### unfeature($video)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### delete($video)
+### delete
+Delete a video and all media files belonging to it
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### bulkDelete
+Delete multiple videos and their media files
 
-### bulkDelete($videosArray)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### createKey()
+### createKey
+Create unique public key to be used for new video
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### createFilename
+Create unique filename to be used for new video
 
-### createFilename()
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### upload($fileData)
+### upload
+Upload a new video file
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### insert
+Insert a video into database
 
-### insert($form)
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### update($identifier, $details)
+### update
+Update a video's fields
+
 ##### Parameters
 ##### Returns
 ##### Examples
 
-### setViews($video, $views)
+### setViews
+Increment video views
+
 ##### Parameters
 ##### Returns
 ##### Examples
+
+### setComments
+Increment video comments
 
-### setComments($video, $comments)
 ##### Parameters
 ##### Returns
 ##### Examples
