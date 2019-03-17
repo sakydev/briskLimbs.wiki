@@ -125,29 +125,63 @@ $videos->owns('jon', '7v0cw_tPRm');
 Check if a value exists against given columns
 
 ##### Parameters
+###### [string] $fields
+Single field or set of field => value to match
+
+###### [mixed] $value [optional]
+Value to match against when $fields is string
+
+###### [string] $fetch [optional]
+Fields to return if match is found
+
 ##### Returns
+Returns boolean or array of fields requested in $fetch parameter
+
 ##### Examples
+```
+```
 
 ### idExists
 Check if given id exists
 
 ##### Parameters
+###### [integer] $id
+ID to check for
+
 ##### Returns
+Boolean depending case of value found
+
 ##### Examples
+```
+```
 
 ### keyExists
 Check if given vkey exists
 
 ##### Parameters
+###### [string] $vkey
+vkey to check for
+
 ##### Returns
+Boolean depending case of value found
+
 ##### Examples
+```
+```
 
 ### filenameExists
 Check if given filename exists
 
 ##### Parameters
+###### [string] $filename
+Filename to check for 
+
 ##### Returns
+Boolean depending case of value found
+
 ##### Examples
+```
+```
 
 ### get
 Get a single video
