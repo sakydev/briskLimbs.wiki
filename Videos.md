@@ -184,25 +184,55 @@ Boolean depending case of value found
 ```
 
 ### get
-Get a single video
+Get all fields for a single video
 
 ##### Parameters
+###### [mixed] $identifier
+Value of field to search against
+
+###### [string] $type [optional]
+Name of field to search against, by default it tries to determine between ID and vkey
+
 ##### Returns
+An array of data consisting of all available columns against matching video.
+
 ##### Examples
+```
+```
 
 ### getField
 Get a single field for a single video
 
 ##### Parameters
+###### [mixed] $identifier
+ID or vkey to search for
+
+###### [string] $field
+Name of field to fetch
+
 ##### Returns
+An array of data for matching video
+
 ##### Examples
+```
+```
 
 ### getFields
 Get a multiple fields for a single video
 
 ##### Parameters
+###### [mixed] $identifier
+ID or vkey to search for
+
+###### [array] $fields
+A list of fields to fetch 
+
 ##### Returns
+An array of data consisting of fields requested only.
+
 ##### Examples
+```
+```
 
 ### setField
 Update a single field of single video
