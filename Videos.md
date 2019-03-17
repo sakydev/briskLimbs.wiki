@@ -858,173 +858,357 @@ An array of videos matching parameters.
 Count total videos matching parameters
 
 ##### Parameters
+###### [array] $parameters [optional]
+An array of parameters to match and count videos against
+
 ##### Returns
+The number of videos found
+
 ##### Examples
+```
+```
 
 ### countActive
 Count total active videos
 
 ##### Parameters
+###### [array] $parameters [optional]
+An array of parameters to match and count videos against
+
 ##### Returns
+The number of videos found
+
 ##### Examples
+```
+```
 
 ### countInactive
 Count total inactive videos
 
 ##### Parameters
+###### [array] $parameters [optional]
+An array of parameters to match and count videos against
+
 ##### Returns
+The number of videos found
+
 ##### Examples
+```
+```
 
 ### countSuccessful
 Count total successful videos
 
 ##### Parameters
+###### [array] $parameters [optional]
+An array of parameters to match and count videos against
+
 ##### Returns
+The number of videos found
+
 ##### Examples
+```
+```
 
 ### countPending
 Count total pending videos
 
 ##### Parameters
+###### [array] $parameters [optional]
+An array of parameters to match and count videos against
+
 ##### Returns
+The number of videos found
+
 ##### Examples
+```
+```
 
 ### countFailed
 Count total failed videos
 
 ##### Parameters
+###### [array] $parameters [optional]
+An array of parameters to match and count videos against
+
 ##### Returns
+The number of videos found
+
 ##### Examples
+```
+```
 
 ### validateUpload
 Validate video upload data before moving into processing queue
 
 ##### Parameters
+###### [object] $fileData
+The raw $_FILES object 
+
 ##### Returns
+True if upload is valid and false if it isn't
+
 ##### Examples
+```
+```
 
 ### validateUpdate
 Validate fields before updating video
 
 ##### Parameters
+###### [array] $fields
+The fields array to be updated
+
 ##### Returns
+True if update is valid and false if it isn't
+
 ##### Examples
+```
+```
 
 ### validateInsert
 Validate form before inserting video
 
 ##### Parameters
+###### [array] $fields
+The fields array to be updated
+
 ##### Returns
+True if update is valid and false if it isn't
+
 ##### Examples
+```
+```
 
 ### validatePermissions
-Validate permissions of user requesting changes to video
+Validate permissions of logged in user requesting changes to video
 
 ##### Parameters
+###### [mixed] $video
+ID or vkey of video to check
+
 ##### Returns
+Boolean
+
 ##### Examples
+```
+```
 
 ### activate
-Set video state to activve
+Set video state to active
 
 ##### Parameters
+###### [mixed] $video
+ID or vkey of video to activate
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### bulkActivate
 Set video state to active for multiple videos
 
 ##### Parameters
+###### [array] $videosArray
+A list of videos to be activated
+
+###### [string] $identifier [optional]
+Column to match list against. If nothing is specified then it is considered 'vkey'.
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### deactivate
 Set video state to inactive
 
 ##### Parameters
+###### [mixed] $video
+ID or vkey of video to deactivate
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### bulkDeactivate
 Set video state to inactive for multiple videos
 
 ##### Parameters
+###### [array] $videosArray
+A list of videos to be deactivated
+
+###### [string] $identifier [optional]
+Column to match list against. If nothing is specified then it is considered 'vkey'.
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### feature
 Set video to featured
 
 ##### Parameters
+###### [mixed] $video
+ID or vkey of video to be featured
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### unfeature
 Remove video from featured
 
 ##### Parameters
+###### [mixed] $video
+ID or vkey of video to be unfeatured
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### delete
 Delete a video and all media files belonging to it
 
 ##### Parameters
-##### Returns
-##### Examples
+###### [mixed] $video
+ID or vkey of video to delete
 
+##### Returns
+Boolean depending on how request went
+
+##### Examples
+```
+```
 ### bulkDelete
 Delete multiple videos and their media files
 
+### deactivate
+Set video state to inactive
+
 ##### Parameters
+###### [array] $videosArray
+A list of vkeys to be deleted
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
+```
+```
 
 ### createKey
 Create unique public key to be used for new video
 
-##### Parameters
 ##### Returns
+Unique video key that doesn't exist in database
+
 ##### Examples
+```
+```
 
 ### createFilename
 Create unique filename to be used for new video
 
-##### Parameters
 ##### Returns
+Unique video filename that doesn't exist in database
+
 ##### Examples
+```
+```
 
 ### upload
 Upload a new video file
 
 ##### Parameters
+###### [object] $fileData
+The raw $_FILES object 
+
 ##### Returns
+filename, path and directory of uploaded video
+
 ##### Examples
+```
+```
 
 ### insert
 Insert a video into database
 
 ##### Parameters
+###### [array] $form
+Raw form fields
+
 ##### Returns
+ID of inserted video
+
 ##### Examples
+```
+```
 
 ### update
 Update a video's fields
 
 ##### Parameters
+###### [mixed] $identifier
+ID or public key
+
+###### [array] $details
+Array with fields and values to be updated
+
 ##### Returns
+Boolean depending on how update went
+
 ##### Examples
+```
+```
 
 ### setViews
 Increment video views
 
 ##### Parameters
+###### [mixed] $video
+ID or public key
+
+###### [integer] $views
+Number of views to increment
+
 ##### Returns
+Boolean
+
 ##### Examples
+```
+```
 
 ### setComments
 Increment video comments
 
 ##### Parameters
+###### [mixed] $video
+ID or public key
+
+###### [integer] $comments
+Number of comments to increment
+
 ##### Returns
+Boolean
+
 ##### Examples
+```
+```
