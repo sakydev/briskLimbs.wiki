@@ -76,11 +76,11 @@ Videos class usage and examples
 - [setViews](#setViews)
 - [setComments](#setComments)
 
-### initialize($database)
+### initialize
 Thus method creates required variables and makes things ready for all other parameters. This is a required method when creating new Videos() object.
 
 ##### Parameters
-###### $database [optional]
+###### [object] $database [optional]
 You can pass already initialized Database object or functional will automatically try to use global object.
 
 ##### Examples
@@ -88,10 +88,21 @@ You can pass already initialized Database object or functional will automaticall
 $videos = new Videos();
 $videos->intialize();
 ```
-### column($identifier)
-##### Parameters
-##### Examples
+### column
+This method determines if given value is video id (int) or vkey (string)
 
+##### Parameters
+###### [mixed] $identifier
+Any videoid or vkey
+
+##### Returns
+Returns 'id' or 'vkey' depending on value provided.
+
+##### Examples
+```
+$videos->column(1412); // outputs id
+$videos->column('7v0cw_tPRm'); // outputs vkey
+```
 ### owns($username, $video)
 ##### Parameters
 ##### Examples
