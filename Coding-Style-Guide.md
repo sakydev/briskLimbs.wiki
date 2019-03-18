@@ -5,6 +5,6 @@ Coding Style Guide
 - [Whitespace, Indentation, and Braces](#)
 - [Blank Lines](#)
 
-##### Naming
-##### Whitespace, Indentation, and Braces
-##### Blank Lines
+#### Naming
+#### Whitespace, Indentation, and Braces
+#### Blank Lines
