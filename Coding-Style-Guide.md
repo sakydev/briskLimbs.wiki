@@ -9,6 +9,7 @@ BriskLimbs is no longer a tiny project after the very first release and we expec
 - [Frontend](#frontend)
 
 #### Naming
+###### Files
 File names must be either camelCase or lowercase. We strongly suggest to keep file names as short as possible so you don't have to use camelCase but when names are more descriptive, you are welcome to use that. 
 
 ```
@@ -16,7 +17,6 @@ error.php
 upload.php
 listUserVideos.php
 ```
-###### Files
 ###### Classes
 ###### Methods
 ###### Functions
