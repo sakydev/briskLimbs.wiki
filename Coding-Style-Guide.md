@@ -2,9 +2,9 @@ BriskLimbs is no longer a tiny project after the very first release and we expec
 
 ### Table of Contents
 - [Naming](#naming)
-- [Whitespace, Indentation, and Braces](#)
-- [Blank Lines](#)
-- [Strings and Primitive Types](#)
+- [Whitespace, Indentation, and Braces](#whitespace-indentation-and-braces)
+- [Blank Lines](#blank-lines)
+- [Strings and Primitive Types](#strings-and-primitive-types)
 - [Comments](#comments)
 - [Frontend](#frontend)
 
