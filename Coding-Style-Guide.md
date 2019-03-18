@@ -9,6 +9,11 @@ BriskLimbs is no longer a tiny project after the very first release and we expec
 - [Frontend](#frontend)
 
 #### Naming
+###### Files
+###### Classes
+###### Methods
+###### Functions
+
 #### Whitespace, Indentation, and Braces
 #### Blank Lines
 #### Strings and Primitive Types
