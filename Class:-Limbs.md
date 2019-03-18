@@ -2,106 +2,55 @@ Limbs class is responsible for holding some major components like Database, Sett
 
 - [initialize](#initialize)
 - [getThemeSettings](#getThemeSettings)
-- [buildTitle](#buildTitle)
-- [buildParameters](#buildParameters)
 - [display](#display)
 - [displayErrorPage](#displayErrorPage)
-- [stretch](#stretch)
-- [addTemplateParameter](#addTemplateParameter)
-- [getTemplateParameter](#getTemplateParameter)
-- [collectTemplateParamters](#collectTemplateParamters)
-- [addAddonParameter](#addAddonParameter)
-- [getAddonParameter](#getAddonParameter)
-- [collectAddonParamters](#collectAddonParamters)
-- [initializeCustomFunctions](#initializeCustomFunctions)
-- [addDirectory](#addDirectory)
 
 ### initialize
 Intializes required variables and makes ready for other methods
-##### Parameters
-##### Returns
+
 ##### Examples
+```
+global $database;
+$limbs = new Limbs($database);
+$limbs->initialize();
+```
 
 ### getThemeSettings
 Fetch all theme related settings
-##### Parameters
-##### Returns
-##### Examples
 
-### buildTitle
-Builds title to be used on each page
-##### Parameters
 ##### Returns
-##### Examples
+An array with all theme related settings
 
-### buildParameters
-Builds parameters by merging from all different arrays
-##### Parameters
-##### Returns
 ##### Examples
-
+```
+$limbs->getThemeSettings();
+```
 ### display
 Displays a page
 ##### Parameters
-##### Returns
+###### [string] $page
+Page name to be displayed
+
+###### [array] $parameters
+Parameters to be sent to HTML for accessing via Twig
+
 ##### Examples
+```
+$limbs->display('video.html', array('total' => 20));
+```
 
 ### displayErrorPage
 Displays an error page
-##### Parameters
-##### Returns
-##### Examples
 
-### stretch
-Load required php file for page
 ##### Parameters
-##### Returns
-##### Examples
+###### [array] $parameters
+An array of parameters to be accessed from HTML via Twig
 
-### addTemplateParameter
-Add a new template parameter
-##### Parameters
-##### Returns
-##### Examples
+###### [string] $message
+An error message to display on page
 
-### getTemplateParameter
-Get value of a template parameter
-##### Parameters
-##### Returns
 ##### Examples
-
-### collectTemplateParamters
-Get all template parameters
-##### Parameters
-##### Returns
-##### Examples
-
-### addAddonParameter
-Adds an addon parameter
-##### Parameters
-##### Returns
-##### Examples
-
-### getAddonParameter
-Get an addon parameter
-##### Parameters
-##### Returns
-##### Examples
-
-### collectAddonParamters
-Fetch all addon parameters
-##### Parameters
-##### Returns
-##### Examples
-
-### initializeCustomFunctions
-Intializes custom functions to be access in Twig templates
-##### Parameters
-##### Returns
-##### Examples
-
-### addDirectory
-Adds a custom directory to search template files in
-##### Parameters
-##### Returns
-##### Examples
+```
+$parameters = array();
+$limbs->displayErrorPage($parameters, 'You must login before uploading');
+```
