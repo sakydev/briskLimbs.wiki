@@ -18,6 +18,32 @@ upload.php
 listUserVideos.php
 ```
 ###### Classes
+All class file names must start with a capital. A file must be named exactly the same as class it represents. 
+
+A few examples of file names are following
+``
+User.php
+Videos.php
+SettingsManager.php
+``
+These classes can then have following content.
+
+```
+class Users extends Users {
+
+}
+```
+```
+class Videos {
+
+}
+```
+```
+class SettingsManager extends Settings {
+
+}
+```
+
 ###### Methods
 ###### Functions
 
