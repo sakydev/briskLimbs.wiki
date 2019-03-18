@@ -1,4 +1,4 @@
-Thumbnails
+Thumbnails is the core class for interacting with physical thumbnail files.
 
 - [getDefault](#getDefault)
 - [get](#get)
