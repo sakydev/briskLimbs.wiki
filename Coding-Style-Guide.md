@@ -18,7 +18,7 @@ upload.php
 listUserVideos.php
 ```
 ###### Classes
-All class file names must start with a capital. A file must be named exactly the same as class it represents. 
+All class file names must be in UpperCamelCase. A file must be named exactly the same as class it represents. 
 
 A few examples of file names are following
 ```
@@ -29,7 +29,7 @@ SettingsManager.php
 These classes can then have following content.
 
 ```
-class Users extends Users {
+class User extends Users {
     // code goes here
 }
 ```
@@ -45,8 +45,25 @@ class SettingsManager extends Settings {
 ```
 
 ###### Methods
-###### Functions
+The method name must use camelCase standard. Each method must explicitly describe the scope.
 
+```
+public function listUsers() {
+    // code here
+}
+
+private static function keys() {
+    // code here
+}
+```
+###### Functions
+Function names must be camelCase staring with a verb. Examples of verb can be is, get, set, compute, refresh, etc.
+
+```
+getDuration();
+setTitle();
+isPlayable();
+```
 #### Whitespace, Indentation, and Braces
 #### Blank Lines
 #### Strings and Primitive Types
