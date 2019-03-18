@@ -1,4 +1,4 @@
-Limbs
+Limbs class is responsible for holding some major components like Database, Settings and Twig for global access as well as communication between PHP and HTML.
 
 - [initialize](#initialize)
 - [getThemeSettings](#getThemeSettings)
