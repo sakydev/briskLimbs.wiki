@@ -21,26 +21,26 @@ listUserVideos.php
 All class file names must start with a capital. A file must be named exactly the same as class it represents. 
 
 A few examples of file names are following
-``
+```
 User.php
 Videos.php
 SettingsManager.php
-``
+```
 These classes can then have following content.
 
 ```
 class Users extends Users {
-
+    // code goes here
 }
 ```
 ```
 class Videos {
-
+    // code goes here
 }
 ```
 ```
 class SettingsManager extends Settings {
-
+    // code goes here
 }
 ```
 
