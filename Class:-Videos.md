@@ -621,6 +621,26 @@ $videos->list($parameters);
 $parameters['duration'] = array('60', '>');
 $videos->list($parameters);
 ```
+```
+// most recent videos by limit
+$params['limit'] = 10;
+$response = $videos->list($params);
+```
+```
+// most viewed videos
+$params = array('sort' => 'views');
+$response = $videos->list($params);
+```
+
+```
+// get videos longer than 60 seconds by jon_snow with more than 100 views
+$params = array(
+  'uploader_name' => 'jon_snow',
+  'duration' => array('60', '<')
+  'views' => array('200', '>')
+);
+$response = $videos->list($params);
+```
 
 ### listTrending
 List most viewed videos since start
