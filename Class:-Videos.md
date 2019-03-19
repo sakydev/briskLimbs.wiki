@@ -153,6 +153,7 @@ Boolean depending case of value found
 
 ##### Examples
 ```
+$videos->idExists(123);
 ```
 
 ### keyExists
@@ -167,6 +168,7 @@ Boolean depending case of value found
 
 ##### Examples
 ```
+$videos->keyExists('143DKSA_DSDA');
 ```
 
 ### filenameExists
@@ -181,6 +183,7 @@ Boolean depending case of value found
 
 ##### Examples
 ```
+$videos->filenameExists('214wdsaDs');
 ```
 
 ### get
@@ -609,6 +612,14 @@ An array consisting of videos that matched pattern after $limit was applied.
 
 ##### Examples
 ```
+// list videos by specific uploader
+$parameters['uploader_name'] = 'limbs';
+$videos->list($parameters);
+```
+```
+// list videos longer than 60 seconds
+$parameters['duration'] = array('60', '>');
+$videos->list($parameters);
 ```
 
 ### listTrending
