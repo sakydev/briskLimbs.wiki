@@ -200,7 +200,7 @@ Boolean depending case of value found
 
 ##### Examples
 ```
-$videos->filenameExists('214wdsaDs');
+$videos->filenameExists('GLXiXBPxyxhkelD');
 ```
 
 ### get
@@ -218,6 +218,12 @@ An array of data consisting of all available columns against matching video.
 
 ##### Examples
 ```
+// get a video by vkey (vkey and id are automatically detected)
+$videos->get('5CGun_cSKF');
+```
+```
+// get a video by filename
+$videos->get('GLXiXBPxyxhkelD', 'filename');
 ```
 
 ### getField
@@ -235,6 +241,16 @@ An array of data for matching video
 
 ##### Examples
 ```
+// get video scope
+$videos->getField('5CGun_cSKF', 'scope')
+```
+```
+get video views
+$videos->getField('5CGun_cSKF', 'views')
+```
+```
+// get video description
+$videos->getField(25125, 'description')
 ```
 
 ### getFields
@@ -252,6 +268,8 @@ An array of data consisting of fields requested only.
 
 ##### Examples
 ```
+// get filename and publish date
+$videos->getFields('5CGun_cSKF', array('filename','date'));
 ```
 
 ### setField
@@ -275,6 +293,8 @@ Boolean depending on how update query went.
 
 ##### Examples
 ```
+// update video title using vkey 
+$videos->setField('title', 'The Great Army', '5CGun_cSKF', 'vkey');
 ```
 
 ### setFieldBulk
@@ -298,6 +318,9 @@ Boolean depending on how update query went.
 
 ##### Examples
 ```
+// activate multiple videos
+$videos = array('AHo41_PX78', 'KcKI1_H84T', 'Ij3Sx_vGjX');
+$videos->setFieldBulk('state', 'active', $videos, 'vkey');
 ```
 
 ### setFields
@@ -318,6 +341,14 @@ Boolean depending on status of update.
 
 ##### Examples
 ```
+// update title, duration and views
+$details = array(
+    'title' => 'All Hail Ragnar',
+    'duration' => 153,
+    'views' => 145212
+);
+
+$videos->setFields($details, 'Ij3Sx_vGjX', 'vkey');
 ```
 
 ### setFieldsBulk
