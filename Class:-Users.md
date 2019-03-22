@@ -56,7 +56,13 @@ Users class is used for handling all signups, logins, permission validations and
 - [uploadAvatar](#uploadAvatar)
 - [uploadCover](#uploadCover)
 
-initialize
+### initialize
+##### Parameters
+##### Returns
+##### Examples
+```
+```
+
 ### column
 Detect if a given value is user id or username
 
