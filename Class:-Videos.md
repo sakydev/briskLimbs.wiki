@@ -139,6 +139,23 @@ Returns boolean or array of fields requested in $fetch parameter
 
 ##### Examples
 ```
+// check if a filename exists
+$this->exists('filename', 'GLXiXBPxyxhkelD');
+```
+```
+// check if a vkey exists
+$this->exists('vkey', '5CGun_cSKF');
+```
+```
+// check if vkey, filename and uploader exist for same video and also return fields
+$match = array(
+    'vkey' => '5CGun_cSKF',
+    'filename' => 'GLXiXBPxyxhkelD',
+    'uploader_name' => 'ivar_the_boneless'
+);
+
+$fields = array('id', 'title', 'duration', 'views');
+$this->exists($match, false, $fields);
 ```
 
 ### idExists
