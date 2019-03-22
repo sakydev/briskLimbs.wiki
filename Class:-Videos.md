@@ -733,6 +733,23 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+// get 10 most viewed videos
+$videos->listTrending(10);
+```
+```
+// get 10 most viewed videos by specific uploader
+$parameters = array(
+    'uploader_name' => 'tommy_shelby'
+);
+$videos->listTrending(10, $parameters);
+```
+```
+// get 10 most viewed videos by specific uploader with duration less than 30 seconds
+$parameters = array(
+    'uploader_name' => 'tommy_shelby', 
+    'duration' => array('30', '<')
+);
+$videos->listTrending(10, $parameters);
 ```
 
 ### listFresh
@@ -750,6 +767,23 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+// get 10 most recent videos
+$videos->listFresh(10);
+```
+```
+// get 10 most recent videos by specific uploader
+$parameters = array(
+    'uploader_name' => 'tommy_shelby'
+);
+$videos->listFresh(10, $parameters);
+```
+```
+// get 10 most recent videos by specific uploader with duration less than 30 seconds
+$parameters = array(
+    'uploader_name' => 'tommy_shelby', 
+    'duration' => array('30', '<')
+);
+$videos->listFresh(10, $parameters);
 ```
 
 ### listByState
@@ -770,6 +804,12 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+// get 10 active videos
+$videos->listByState('active', 10);
+```
+```
+// get 10 inactive videos
+$videos->listByState('inactive', 10);
 ```
 
 ### listActive
@@ -787,6 +827,15 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+// get 10 active videos
+$videos->listActive(10);
+```
+```
+// get 10 active videos by specific uploader
+$parameters = array(
+    'uploader_name' => 'tommy_shelby'
+);
+$videos->listActive(10, $parameters);
 ```
 
 ### listInactive
