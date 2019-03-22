@@ -319,8 +319,8 @@ Boolean depending on how update query went.
 ##### Examples
 ```
 // activate multiple videos
-$videos = array('AHo41_PX78', 'KcKI1_H84T', 'Ij3Sx_vGjX');
-$videos->setFieldBulk('state', 'active', $videos, 'vkey');
+$list= array('AHo41_PX78', 'KcKI1_H84T', 'Ij3Sx_vGjX');
+$videos->setFieldBulk('state', 'active', $list, 'vkey');
 ```
 
 ### setFields
@@ -369,6 +369,14 @@ Boolean depending on status of update.
 
 ##### Examples
 ```
+// activate multiple videos, make them private and change their uploader
+$fields = array(
+    'state' => 'active',
+    'scope' => 'private',
+    'uploader_name' => 'luca'
+);
+$list = array('AHo41_PX78', 'KcKI1_H84T', 'Ij3Sx_vGjX');
+$videos->setFieldsBulk($fields, $list);
 ```
 
 ### getById
@@ -383,6 +391,7 @@ An array consisting of all columns for matching video.
 
 ##### Examples
 ```
+$videos->getById(124521);
 ```
 
 ### getByKey
@@ -397,6 +406,7 @@ An array consisting of all columns for matching video.
 
 ##### Examples
 ```
+$videos->getByKey('5CGun_cSKF');
 ```
 
 ### getByFilename
@@ -411,6 +421,7 @@ An array consisting of all columns for matching video.
 
 ##### Examples
 ```
+$videos->getByFilename('GLXiXBPxyxhkelD');
 ```
 
 ### getId
@@ -425,6 +436,7 @@ ID for matching video
 
 ##### Examples
 ```
+$videos->getId('5CGun_cSKF');
 ```
 
 ### getKey
@@ -439,6 +451,7 @@ vkey for matching video
 
 ##### Examples
 ```
+$videos->getKey(15123);
 ```
 ### getFilename
 Get Filename of video
@@ -452,6 +465,7 @@ Filename for matching video
 
 ##### Examples
 ```
+$videos->getFilename('5CGun_cSKF');
 ```
 
 ### getUploaderId
@@ -466,6 +480,7 @@ Video uploader's ID for matching video
 
 ##### Examples
 ```
+$videos->getUploaderId('5CGun_cSKF');
 ```
 
 ### getUploaderName
@@ -480,6 +495,7 @@ Video uploader's name for matching video
 
 ##### Examples
 ```
+$videos->getUploaderName('5CGun_cSKF');
 ```
 
 ### getDate
@@ -494,6 +510,7 @@ The publish date for matching video
 
 ##### Examples
 ```
+$videos->getDate('5CGun_cSKF');
 ```
 
 ### getTitle
@@ -508,6 +525,7 @@ The title for matching video
 
 ##### Examples
 ```
+$videos->getTitle('5CGun_cSKF');
 ```
 
 ### getDescription
@@ -522,6 +540,7 @@ Description for matching video
 
 ##### Examples
 ```
+$videos->description ('5CGun_cSKF');
 ```
 
 ### getScope
@@ -536,6 +555,7 @@ Scope for matching video
 
 ##### Examples
 ```
+$videos->getScope('5CGun_cSKF');
 ```
 
 ### getFeatured
@@ -550,6 +570,7 @@ Featured status for matching video
 
 ##### Examples
 ```
+$videos->getFeatured('5CGun_cSKF');
 ```
 
 ### getStatus
@@ -564,6 +585,7 @@ Processing status for matching video
 
 ##### Examples
 ```
+$videos->getStatus('5CGun_cSKF');
 ```
 ### getQualities
 Get qualities of video
@@ -577,6 +599,7 @@ List of available qualities for matching video
 
 ##### Examples
 ```
+$videos->getQualities('5CGun_cSKF');
 ```
 
 ### getDuration
@@ -591,6 +614,7 @@ Duration for matching video
 
 ##### Examples
 ```
+$videos->getDuration('5CGun_cSKF');
 ```
 
 ### getThumbnailsCount
@@ -605,6 +629,7 @@ Total thumbnails count for matching video
 
 ##### Examples
 ```
+$videos->getThumbnailsCount('5CGun_cSKF');
 ```
 
 ### getViews
@@ -619,6 +644,7 @@ Total views count for matching video
 
 ##### Examples
 ```
+$videos->getViews('5CGun_cSKF');
 ```
 
 ### getComments
@@ -633,6 +659,7 @@ Total comments count for matching video
 
 ##### Examples
 ```
+$videos->getComments('5CGun_cSKF');
 ```
 ### getState
 Get state of video
@@ -646,6 +673,7 @@ State for matching video
 
 ##### Examples
 ```
+$videos->getState('5CGun_cSKF');
 ```
 
 ### list
