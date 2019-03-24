@@ -853,6 +853,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listInactive(10);
 ```
 
 ### listByStatus
@@ -873,6 +874,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listByStatus('failed', 10);
 ```
 ### listSuccessful
 List successfully processed videos
@@ -889,6 +891,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listSuccessful(10);
 ```
 
 ### listPending
@@ -905,6 +908,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listPending(10);
 ```
 
 ### listFailed
@@ -921,6 +925,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listFailed(10);
 ```
 
 ### listByScope
@@ -941,6 +946,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listByScope('public', 10);
 ```
 
 ### listPublic
@@ -957,6 +963,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listPublic(10);
 ```
 
 ### listPrivate
@@ -973,6 +980,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listPrivate(10);
 ```
 
 ### listUnlist
@@ -989,6 +997,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listUnlist(10);
 ```
 
 ### listByUploader
@@ -1008,6 +1017,7 @@ An array of videos matching parameters.
 
 ##### Examples
 ```
+$videos->listByUploader('ralph', 10);
 ```
 
 ### count
@@ -1022,6 +1032,13 @@ The number of videos found
 
 ##### Examples
 ```
+// count all videos
+$videos->count();
+```
+```
+// count videos with 100+ comments
+$parameters['comments'] = array(100, '>');
+$videos->count($parameters);
 ```
 
 ### countActive
@@ -1036,6 +1053,7 @@ The number of videos found
 
 ##### Examples
 ```
+$videos->countActive();
 ```
 
 ### countInactive
@@ -1050,6 +1068,7 @@ The number of videos found
 
 ##### Examples
 ```
+$videos->countInactive();
 ```
 
 ### countSuccessful
@@ -1064,6 +1083,7 @@ The number of videos found
 
 ##### Examples
 ```
+$videos->countSuccessful();
 ```
 
 ### countPending
@@ -1078,6 +1098,7 @@ The number of videos found
 
 ##### Examples
 ```
+$videos->countPending();
 ```
 
 ### countFailed
@@ -1092,6 +1113,7 @@ The number of videos found
 
 ##### Examples
 ```
+$videos->countFailed();
 ```
 
 ### validateUpload
@@ -1106,6 +1128,10 @@ True if upload is valid and false if it isn't
 
 ##### Examples
 ```
+$upload = $_FILES['video'];
+if ($videos->validateUpload($upload)) {
+    // video is valid for upload
+}
 ```
 
 ### validateUpdate
@@ -1120,6 +1146,10 @@ True if update is valid and false if it isn't
 
 ##### Examples
 ```
+$fields = array('title' => 'hello world', 'duration' => '100');
+if ($videos->validateUpdate($fields)) {
+    // video is valid for update
+}
 ```
 
 ### validateInsert
@@ -1134,6 +1164,14 @@ True if update is valid and false if it isn't
 
 ##### Examples
 ```
+$fields = array(
+    'title' => 'hello world', 
+    'uploader_name' => 'snow', 
+    'uploader_id', 212
+);
+if ($videos->validateInsert($fields)) {
+    // video is valid for insertion
+}
 ```
 
 ### validatePermissions
@@ -1148,6 +1186,10 @@ Boolean
 
 ##### Examples
 ```
+// let a user activate a video if has permissions
+if ($videos->validatePermissions(2144)) {
+    $videos->activate(2144); // note that activate function performs that check itself
+}
 ```
 
 ### activate
@@ -1162,6 +1204,7 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$videos->activate(142412);
 ```
 
 ### bulkActivate
@@ -1179,6 +1222,8 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$list = array(141532, 12411, 14245);
+$videos->bulkActivate($list, 'id');
 ```
 
 ### deactivate
@@ -1193,6 +1238,7 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$videos->deactivate(214124);
 ```
 
 ### bulkDeactivate
@@ -1210,6 +1256,8 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$list = array(141532, 12411, 14245);
+$videos->bulkDeactivate($list, 'id');
 ```
 
 ### feature
@@ -1224,6 +1272,7 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$videos->feature(9242);
 ```
 
 ### unfeature
@@ -1238,6 +1287,7 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$videos->unfeature(9242);
 ```
 
 ### delete
@@ -1252,12 +1302,10 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$videos->delete(124214);
 ```
 ### bulkDelete
 Delete multiple videos and their media files
-
-### deactivate
-Set video state to inactive
 
 ##### Parameters
 ###### [array] $videosArray
@@ -1268,6 +1316,8 @@ Boolean depending on how request went
 
 ##### Examples
 ```
+$list = array('214_ASd', 'dJWDI_31K', 'AGA_142245');
+$videos->bulkDelete($list);
 ```
 
 ### createKey
@@ -1278,6 +1328,7 @@ Unique video key that doesn't exist in database
 
 ##### Examples
 ```
+$videos->createKey();
 ```
 
 ### createFilename
@@ -1288,6 +1339,7 @@ Unique video filename that doesn't exist in database
 
 ##### Examples
 ```
+$videos->createFilename();
 ```
 
 ### upload
@@ -1302,6 +1354,8 @@ filename, path and directory of uploaded video
 
 ##### Examples
 ```
+$fileData = $_FILES['fileData'];
+$videos->upload($fileData);
 ```
 
 ### insert
@@ -1316,6 +1370,14 @@ ID of inserted video
 
 ##### Examples
 ```
+$form = array(
+    'title' => 'King Ragnar is dead',
+    'description' => 'Well, he is dead. What else?',
+    'filename' => $videos->createFilename(), // usually this is created and returned when calling upload() 
+    'uploader_id' => $users->userId(), // logged in userid
+    'uploader_name' => $users->username() // logged in username 
+);
+$videos->insert($form);
 ```
 
 ### update
@@ -1333,6 +1395,8 @@ Boolean depending on how update went
 
 ##### Examples
 ```
+$fields = array('state' => 'active', 'duration' => 100, 'views' => 4219);
+$videos->update(72421, $fields);
 ```
 
 ### setViews
@@ -1350,6 +1414,7 @@ Boolean
 
 ##### Examples
 ```
+$videos->setViews(187321); // increment 1 view
 ```
 
 ### setComments
@@ -1367,4 +1432,5 @@ Boolean
 
 ##### Examples
 ```
+$videos->setComments(187321); // increment 1 comment
 ```
