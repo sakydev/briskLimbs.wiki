@@ -16,68 +16,70 @@ Fetches initial data for user and makes other methods available
 ##### Returns
 ##### Examples
 ```
+$user = new User(823);
+$user->fetch();
 ```
 
 ### name
 Get username of user
 
-##### Returns
 ##### Examples
 ```
+$user->name();
 ```
 
 ### userId
 Get userid of user
 
-##### Returns
 ##### Examples
 ```
+$user->id();
 ```
 
 ### email
 Get email of user
 
-##### Returns
 ##### Examples
 ```
+$user->email();
 ```
 
 ### level
 Get level of user
 
-##### Returns
 ##### Examples
 ```
+$user->level();
 ```
 
 ### date
 Get signup date of user
 
-##### Returns
 ##### Examples
 ```
+$user->date();
 ```
 
 ### status
 Get status of user
 
-##### Returns
 ##### Examples
 ```
+$user->status();
 ```
 
 ### dob
 Get date of birth of user
 
-##### Returns
 ##### Examples
 ```
+$user->dob();
 ```
 
 ### bio
 Get bio of user
 
-##### Returns
 ##### Examples
 ```
+$user->bio();
 ```
