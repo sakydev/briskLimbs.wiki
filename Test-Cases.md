@@ -1,6 +1,5 @@
 This document describes all the different sections of BriskLimbs that you should test before considering your installation stable. 
 
-
 ## Table of contents
 
 - Admin Area
@@ -19,3 +18,19 @@ This document describes all the different sections of BriskLimbs that you should
     - [Upload](#upload)
     - [Channel](#channel)
     - [Watch](#watch)
+
+### Dashboard
+### Videos
+### Users
+### Settings
+### Categories
+### Ads
+### Skins
+### Addons
+
+### Home
+### Browse
+### Search
+### Upload
+### Channel
+### Watch
