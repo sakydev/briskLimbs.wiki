@@ -65,6 +65,77 @@ setTitle();
 isPlayable();
 ```
 #### Whitespace, Indentation, and Braces
+No tabs. Indents are 2 spaces (configure your editor to convert tabs to 2 spaces).
+Indent after each new { or block-like construct.
+The { brace should start on the same line and the } brace ends on own line.
+Example:
+
+```
+// YES:
+for ($i = 0; $i < 10; $i++) {
+  for ($j = 0; $j < 10; $j = $j + 2) {
+    try {
+      if ($i == $j || $i == 0) {
+        // ..
+      } else if ($i > $j) {
+        // ..    
+      } else {
+        // ..  
+      }
+    } catch {
+      // ..
+    }
+  }
+}
+
+```
+One statement per line, each ending in semi-colon. No trailing whitespace.
+
+```
+// NO:
+$foo = 'this'; $bar = 'that';
+```
+```
+// YES:
+$foo = 'this';
+$bar = 'that';
+```
+There should be a space before each ( and before each {.
+There should be a space before and after each operator (+, -, &&, ||, ==, =, etc.).
+Example:
+
+```	
+// NO:
+while($i+$j<30 || $i<100) {
+  $i=$j + $i*2;
+}
+```
+```
+// YES:
+while ($i + $j < 30 || $i < 100) {
+  $i = $j + $i * 2;
+}
+```
+// NO:
+$domainName = ‘vinaudit.com’;
+$protocol   = ‘http’;
+```
+```
+// YES:
+$domainName = ‘vinaudit.com’;
+$protocol = ‘http’;
+```
+There should be no space between [ and ] for array access:
+```
+// NO:
+$array[ $i ]
+```
+```
+// YES:
+$array[$i]
+```
+
+
 #### Blank Lines
 #### Strings and Primitive Types
 #### Comments
