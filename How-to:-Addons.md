@@ -14,5 +14,7 @@ Addons are small bundles of functionality that can be added on top of BriskLimbs
 - They are easier to developer and maintain 
 
 ### Addon Hooks
+Hooks are functions that can be registered for using in Twig templates. Addon hooks are optional because BriskLimbs supports a global hook function "hook" for calling any PHP function in Twig templates but it is better if you manually register addon hooks for better code readability. Here is [how to register addon hook in BriskLimbs](https://github.com/briskLimbs/briskLimbs/wiki/Class:-Addons#addHook)
+
 ### Addon Triggers
 ### HelloWorld Addon
