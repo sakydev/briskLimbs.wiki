@@ -116,16 +116,6 @@ while ($i + $j < 30 || $i < 100) {
   $i = $j + $i * 2;
 }
 ```
-```
-// NO:
-$domainName = ‘vinaudit.com’;
-$protocol   = ‘http’;
-```
-```
-// YES:
-$domainName = ‘vinaudit.com’;
-$protocol = ‘http’;
-```
 There should be no space between [ and ] for array access:
 ```
 // NO:
@@ -135,9 +125,108 @@ $array[ $i ]
 // YES:
 $array[$i]
 ```
-
-
 #### Blank Lines
+Within a PHP file, a single blank line appears:
+- After the initial <?php tag.
+- Blank line before logical groupings of declarations.
+- Blank line before a class or function, but:
+- No blank line between comments and the code them are describing.
+- Within a class/function:
+- No blank lines at the start or end of a class/function body.
+- A blank link can be used in the middle to create groupings of statements.
+
+Example:
+```
+<?php
+
+require_once(‘root.inc.php’);
+require_once($ROOT . ‘utils/file.php’);
+require_once($ROOT . ‘model/account.php’);
+
+ini_set('display_errors', '1');
+ini_set('memory_limit', '1024M');
+
+/**
+ * A sample class for representing statistics across all accounts.
+ */
+class AccountStatistics {
+  public $accountsList;
+  public $totalAccounts;
+
+  public function __construct() {
+    $this->accountsList = Account::getAccountsList();
+    $this->totalAccounts = count($this->accountsList);
+  }
+```
+```
+  /**
+   * Compute the average balance pending across active accounts.
+   */
+  public function computeActiveAverageBalance() {
+    // First, compute the number of total active accounts.
+    $totalActiveAccounts = 0;
+    foreach ($this->accountsList as $account) {
+      if ($account->isActive()) {
+        $totalActiveAccounts++;
+      }
+    }
+    
+    // Next, compute the total balance owed in active accounts.
+    $totalBalance = 0.0;
+    foreach ($this->accountsList as $account) {
+      if ($account->isActive()) {
+        $totalBalance += $account->getBalance();
+      }
+    }
+    
+    return $totalBalance / $totalActiveAccounts;
+  }
+}
+```
 #### Strings and Primitive Types
+Prefer using single quoted strings unless you need variables parsed:
+```
+// NO:
+“Simple string”
+
+// YES:
+‘Simple string’
+“String with $variableName”
+“String with special character\n”
+“String with ‘single quote’”
+```	
+Strings should be concatenated with a space between the concatenation operator:
+```	
+// NO:
+‘Username: ’.$userName
+
+// YES:
+‘Username: ’ . $userName
+```	
+Long strings should be wrapped with 4 spaces of indentation:
+```
+// YES:
+$longDummyText = ‘Lorem ipsum dolor sit amet, consectetur adipiscing elit. ’ .
+    ‘Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed ’ .
+    ‘nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.’;
+```	
+Write true, false, and null in lowercase:
+```	
+// YES:
+if ($account == null) {
+  return false;
+} else {
+  return true;
+}
+```	
+Arrays should declared with a space after each “,” or 4 spaces of indentation on following lines as shown below:
+```	
+// YES:
+$domains = array(‘google.com’, ‘yahoo.com’, ‘facebook.com’);
+$longDomainsList = array(
+    ‘google.com’,
+    ‘yahoo.com’,
+    ‘facebook.com’);
+```
 #### Comments
 #### Frontend
