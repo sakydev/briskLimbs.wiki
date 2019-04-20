@@ -229,4 +229,57 @@ $longDomainsList = array(
     ‘facebook.com’);
 ```
 #### Comments
+Good code should generally be self-explanatory, so comments are generally not required. When used, comments should be used to summarise what classes or functions, or to annotate some aspect that is not obvious in the code:
+```
+<?php
+
+/**
+ * This class represents a request issued through the HTTP protocol.
+ * Usage:
+ *   $httpRequest = new HttpRequest();
+ *   $content = $httpRequest->getUrl(‘http://ip-check.net/myip’);
+ *   print $content;
+ */
+class HttpRequest {
+
+  /* Get contents from a http:// or https:// URL. */
+  public function getUrl($url) {
+    try {
+      // Note: an exception is thrown if $url cannot be reached.
+      return file_get_contents($url);
+    } catch (Exception $exception) {
+      return false;
+    }
+  }
+}
+```
 #### Frontend
+The reason why we use Twig templating engine is to keep backend and frontend completely separate. The logic code should always stay within PHP files while displaying results is part of HTML templates. 
+
+```
+// No
+{% videos = new Videos() %}
+{% results = videos->listFresh(12) %}
+{% for video in videos %}
+  Title is {{video.title}}
+{% endfor %}
+```
+// YES
+$videos = new Videos();
+$limbs->display('videos.html', array('results' => $videos->listFresh(12)));
+
+{% for video in results %}
+  Title is {{video.title}}
+{% endfor %}
+```
+```
+JavaScript and CSS should be placed in separate files as much as possible and try avoiding in-line styles.
+```
+// NO
+<div style="background-color: red; max-height: 200px;">
+	
+</div>
+```
+
+### Consistency & Judgement	
+The main purpose of a style guide is to promote consistency. In general, please remember to use your best judgement to ensure that each line of code is written as elegantly as possible!
