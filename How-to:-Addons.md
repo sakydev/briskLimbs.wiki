@@ -192,9 +192,9 @@ We have two options to display this message. We either use "Hooks" and manually 
 Add following code before `$menu` variable 
 
 ```
-function displayMessage() {
+function sayHello() {
 	global $limbs;
-	return $limbs->database->update('hello_world', array('message' => $_POST['message']))['message'];
+	echo $limbs->database->getOne('hello_world')['message'];
 }
 ```
 So now our `helloworld.php` looks like this.
@@ -206,9 +206,9 @@ define('HELLOWORLD_CORE_PATH', __DIR__);
 define('HELLOWORLD_CORE_NAME', basename(HELLOWORLD_CORE_PATH));
 $pages = HELLOWORLD_CORE_NAME . '|pages';
 
-function displayMessage() {
+function sayHello() {
 	global $limbs;
-	return $limbs->database->update('hello_world', array('message' => $_POST['message']))['message'];
+	echo $limbs->database->getOne('hello_world')['message'];
 }
 
 $menu = array(
@@ -226,5 +226,15 @@ $addons->addMenu($menu);
 Place following code anywhere in Skin template files where you'd like this message to appear.
 
 ```
-{{hook('displayMessage')}}
+{{hook('sayHello')}}
 ```
+
+- Display using Triggers 
+Let's make this message show at top of sidebar on watch video page. Add following code at end of `helloworld.php`
+
+```
+$addons->addTrigger('sayHello', 'watch_sidebar_top');
+```
+Now open any video and you should see this message in sidebar. 
+
+And that's it for our Addons tutorial. If you have any suggestions, please drop them in comments section below. 
