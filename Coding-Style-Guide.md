@@ -116,6 +116,7 @@ while ($i + $j < 30 || $i < 100) {
   $i = $j + $i * 2;
 }
 ```
+```
 // NO:
 $domainName = ‘vinaudit.com’;
 $protocol   = ‘http’;
