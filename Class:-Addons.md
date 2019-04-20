@@ -35,6 +35,7 @@ Addons class enables developers to build or enhance chunks of features which can
 Scans Addons directory and returns list of addons available to be installed
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -43,6 +44,7 @@ Scans Addons directory and returns list of addons available to be installed
 Counts total installed addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -51,6 +53,7 @@ Counts total installed addons
 List Addons matching several dynamic parameters
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -59,6 +62,7 @@ List Addons matching several dynamic parameters
 Check if an addon is installed
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -67,6 +71,7 @@ Check if an addon is installed
 List active addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -75,6 +80,7 @@ List active addons
 List inactive addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -83,6 +89,7 @@ List inactive addons
 Installs an addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -91,6 +98,7 @@ Installs an addon
 Get all details for an addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -99,6 +107,7 @@ Get all details for an addon
 Get a single field of an addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -107,6 +116,7 @@ Get a single field of an addon
 Get multiple fields of an addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -115,6 +125,7 @@ Get multiple fields of an addon
 Get an addon's display name
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -123,6 +134,7 @@ Get an addon's display name
 Get an addon's version
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -131,6 +143,7 @@ Get an addon's version
 Get an addon's description
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -139,6 +152,7 @@ Get an addon's description
 Get an addon's author name
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -147,6 +161,7 @@ Get an addon's author name
 Get an addon's status
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -155,6 +170,7 @@ Get an addon's status
 Get an addon's directory
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -163,6 +179,7 @@ Get an addon's directory
 Update a single field of single addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -171,6 +188,7 @@ Update a single field of single addon
 update a single field of multiple addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -179,6 +197,7 @@ update a single field of multiple addons
 update multiple fields of single video
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -187,6 +206,7 @@ update multiple fields of single video
 update multiple columns of multiple addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -196,6 +216,7 @@ update multiple columns of multiple addons
 Set addon state to active
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -204,6 +225,7 @@ Set addon state to active
 Set addon state to active for multiple addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -212,6 +234,7 @@ Set addon state to active for multiple addons
 Set addon state to inactive
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -220,6 +243,7 @@ Set addon state to inactive
 Set addon state to inactive for multiple addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -228,6 +252,7 @@ Set addon state to inactive for multiple addons
 Uninstall an addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -236,6 +261,7 @@ Uninstall an addon
 Uninstall multiple addons
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -244,6 +270,7 @@ Uninstall multiple addons
 Loads all active functions by requiring their main files during BriskLimbs init phase
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -252,6 +279,7 @@ Loads all active functions by requiring their main files during BriskLimbs init 
 Adds an addon hook to inject functionality
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -260,6 +288,7 @@ Adds an addon hook to inject functionality
 Adds a new menu in admin area
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -267,6 +296,7 @@ Adds a new menu in admin area
 ### display
 Display template file in admin area from addon 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -275,6 +305,7 @@ Display template file in admin area from addon
 Returns URL for an addon
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
@@ -283,6 +314,7 @@ Returns URL for an addon
 Register a new trigger
 
 ##### Parameters
+##### Returns
 ##### Examples
 ```
 ```
