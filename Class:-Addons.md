@@ -448,8 +448,8 @@ $addons->deactivate('tags_dip');
 Set addon state to inactive for multiple addons
 
 ##### Parameters
-###### [array] $videosArray
-A list of videos to be deactivated
+###### [array] $addonsArray
+A list of addons to be deactivated
 
 ###### [string] $identifier [optional]
 Column to match list against. If nothing is specified then it is considered 'name'.
@@ -467,69 +467,136 @@ $addons->bulkDeactivate($list, 'id');
 Uninstall an addon
 
 ##### Parameters
+###### [string] $name
+Name of addon to uninstall 
+
 ##### Returns
+Boolean depending on result
+
 ##### Examples
 ```
+$addons->uninstall('facebook_comments');
 ```
 
 ### bulkUninstall
 Uninstall multiple addons
 
 ##### Parameters
+###### [array] $names
+A list of names of addons to be uninstalled
+
 ##### Returns
+Boolean depending on result
+
 ##### Examples
 ```
+$list = array('tags_dip', 'facebook_commets');
+$addons->bulkUninstall($list);
 ```
 
 ### load
 Loads all active functions by requiring their main files during BriskLimbs init phase
 
-##### Parameters
-##### Returns
-##### Examples
-```
-```
-
 ### addHook
 Adds an addon hook to inject functionality
 
 ##### Parameters
+###### [string] $name
+Name of hook to be used in Twig templates
+
+###### [string] $function
+Function to be called when hooked 
+
 ##### Returns
+Boolean
+
 ##### Examples
 ```
+// create function 
+function sayHello() {
+  echo "Hello world";
+}
+
+// register hook
+$addons->addHook('hello', 'sayHello');
+
+// use hook in templates like
+{{hello()}}
 ```
 
 ### addMenu
 Adds a new menu in admin area
 
 ##### Parameters
-##### Returns
+###### [array] $menu
+An array containing details of menu
+
 ##### Examples
 ```
+$menu = array(
+  'developer_tools' => array(
+    'display_name' => 'Developer Tools',
+    'sub' => array( // this is needed only when you want a sub menu
+      'PHP Info' => $pages . '|info.php',
+      'Requirements' => $pages . '|requirements.php',
+      'Server Configs' => $pages . '|configs.php'
+    )
+  )
+);
+
+$addons->addMenu($menu);
 ```
 
 ### display
 Display template file in admin area from addon 
+
 ##### Parameters
-##### Returns
+###### [string] $addonCoreDirectoryName
+Base name of addon's main directory
+
+###### [string] $file
+html file relative to $addonCoreDirectoryName
+
+###### [array] $parameters [optional]
+An array of parameters to assign to template
+
 ##### Examples
 ```
+$addons->display('tagsDip', 'pages/requirements.html', $parameters)
 ```
 
 ### url
 Returns URL for an addon
 
 ##### Parameters
+###### [string] $name
+Name of addon 
+
 ##### Returns
+String URL for addon
+
 ##### Examples
 ```
+$addons->url('tags_dip'); // /var/www/html/addons/tagsDip
 ```
 
 ### addTrigger
 Register a new trigger
 
 ##### Parameters
+###### [string] $function
+Name of function to be called
+
+###### [string] $location
+Where this function should be called
+
+###### [string] $return [optional]
+Fields to be returned by trigger
+
 ##### Returns
+Boolean
+
 ##### Examples
 ```
+$addons->addTrigger('facebookScript', 'body_before');
 ```
