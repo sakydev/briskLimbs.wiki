@@ -279,6 +279,19 @@ JavaScript and CSS should be placed in separate files as much as possible and tr
 	
 </div>
 ```
+```
+// YES
+<link rel="stylesheet" type="text/css" href="custom.css">
+<div class="custom-styles">
+	
+</div>
+
+// In custom.css
+.custom-styles {
+  background-color: red;
+  max-height: 200px;
+}
+```
 
 ### Consistency & Judgement	
 The main purpose of a style guide is to promote consistency. In general, please remember to use your best judgement to ensure that each line of code is written as elegantly as possible!
