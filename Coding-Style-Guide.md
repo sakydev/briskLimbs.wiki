@@ -272,7 +272,6 @@ $limbs->display('videos.html', array('results' => $videos->listFresh(12)));
   Title is {{video.title}}
 {% endfor %}
 ```
-```
 JavaScript and CSS should be placed in separate files as much as possible and try avoiding in-line styles.
 ```
 // NO
