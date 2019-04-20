@@ -47,7 +47,7 @@ Addon triggers are location throughout BriskLimbs Skin where you can inject func
 Here is [how to add addon trigger in BriskLimbs](https://github.com/briskLimbs/briskLimbs/wiki/Class:-Addons#addtrigger)
 
 ### HelloWorld Addon
-Now that you have basics under the belt, we are ready to get started with building a little addon of our own. Here is what this addon will have. You can grab complete [code for HelloWorld Addon here](https://github.com/briskLimbs/HelloWorldAddon)
+Now that you have basics under the belt, we are ready to get started with building a little addon of our own. Here is what this addon will have. You can grab complete code for HelloWorld Addon [here](https://github.com/briskLimbs/HelloWorldAddon)
 
 - A database table to store welcome message
 - An admin menu which links to an admin page to update welcome message
