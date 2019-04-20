@@ -169,3 +169,62 @@ Paste following code in `welcome.html`
 {% endblock %}
 
 ```
+##### #6. Add admin menu
+Our admin area template is ready and now we should add an admin menu to be able to edit the message. We can create an admin menu using `addMenu()` method. Paste following code at end of `helloworld.php`
+
+```
+$menu = array(
+  'hello_world' => array(
+    'display_name' => 'HelloWorld',
+    'sub' => array(
+      'Edit Message' => $pages . '|welcome.php'
+    )
+  )
+);
+
+$addons->addMenu($menu);
+```
+This creates a menu "HelloWorld" with a sub menu "Edit Message" which takes us to `welcome.php` for editing message. You can change message to anything we like. 
+
+##### #7. Display message
+We have two options to display this message. We either use "Hooks" and manually edit a skin file or automatically insert message using a "Trigger". This tutorial will show both methods but first we need to add function for displaying message.
+
+Add following code before `$menu` variable 
+
+```
+function displayMessage() {
+	global $limbs;
+	return $limbs->database->update('hello_world', array('message' => $_POST['message']))['message'];
+}
+```
+So now our `helloworld.php` looks like this.
+```
+<?php
+  
+$addons = new Addons();
+define('HELLOWORLD_CORE_PATH', __DIR__);
+define('HELLOWORLD_CORE_NAME', basename(HELLOWORLD_CORE_PATH));
+$pages = HELLOWORLD_CORE_NAME . '|pages';
+
+function displayMessage() {
+	global $limbs;
+	return $limbs->database->update('hello_world', array('message' => $_POST['message']))['message'];
+}
+
+$menu = array(
+  'hello_world' => array(
+    'display_name' => 'HelloWorld',
+    'sub' => array(
+      'Edit Message' => $pages . '|welcome.php'
+    )
+  )
+);
+
+$addons->addMenu($menu);
+```
+- Display using Hooks
+Place following code anywhere in Skin template files where you'd like this message to appear.
+
+```
+{{hook('displayMessage')}}
+```
