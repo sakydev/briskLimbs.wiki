@@ -117,100 +117,175 @@ $addons->listActive(10);
 ### listInactive
 List inactive addons
 
-##### Parameters
+###### [array] $parameters [optional]
+Additional parameters to apply 
+
 ##### Returns
+An array of addons matching parameters.
+
 ##### Examples
 ```
+// get 10 installed but inactive addons
+$addons->listInactive(10);
 ```
 
 ### install
 Installs an addon
 
 ##### Parameters
+###### [string] $name
+Name of addon to install 
+
 ##### Returns
+Integer ID of installed addon
+
 ##### Examples
 ```
+$addons->install('tags_dip');
 ```
 
 ### get
 Get all details for an addon
 
 ##### Parameters
+###### [string] $name
+Name of addon to get details for
+
 ##### Returns
+An array with all details
+
 ##### Examples
 ```
+$addons->get('social_crow');
 ```
 
 ### getField
 Get a single field of an addon
 
 ##### Parameters
+###### [string] $name
+Name of addon
+
+###### [string] $field 
+Field to get
+
 ##### Returns
+An array with details
+
 ##### Examples
 ```
+$addons->getField('tags_dip', 'version'); // get version
+```
+```
+$addons->getField('tags_dip', 'description'); // get description
 ```
 
 ### getFields
 Get multiple fields of an addon
 
-##### Parameters
+###### [string] $name
+name to search for
+
+###### [array] $fields
+A list of fields to fetch 
+
 ##### Returns
+An array of data consisting of fields requested only.
+
 ##### Examples
 ```
+// get author and version
+$addons->getFields('tags_dip', array('author','version'));
 ```
 
 ### displayName
 Get an addon's display name
 
 ##### Parameters
+###### [string] $name
+Internal name of addon 
+
 ##### Returns
+Display name of addon
+
 ##### Examples
 ```
+$addons->displayName('tags_dip'); // tagsDip
 ```
 
 ### version
 Get an addon's version
 
 ##### Parameters
+###### [string] $name
+Internal name of addon 
+
 ##### Returns
+Integer version
+
 ##### Examples
 ```
+$addons->version('tags_dip'); // 1.0
 ```
 
 ### description
 Get an addon's description
 
 ##### Parameters
+###### [string] $name
+Internal name of addon 
+
 ##### Returns
+String description of addon
+
 ##### Examples
 ```
+$addons->description('tags_dip'); // "This allows you to insert custom tags"
 ```
 
 ### author
 Get an addon's author name
 
 ##### Parameters
+###### [string] $name
+Internal name of addon 
+
 ##### Returns
+Author name of addon
+
 ##### Examples
 ```
+$addons->author('tags_dip'); // BriskLimbs
 ```
 
 ### status
 Get an addon's status
 
 ##### Parameters
+###### [string] $name
+Internal name of addon 
+
 ##### Returns
+Status of addon
+
 ##### Examples
 ```
+$addons->status('tags_dip');
 ```
 
 ### directory
 Get an addon's directory
 
 ##### Parameters
+###### [string] $name
+Internal name of addon 
+
 ##### Returns
+Full directory path of addon
+
 ##### Examples
 ```
+$addons->directory('tags_dip'); // /var/www/html/addons/tagsDip
 ```
 
 ### setField
