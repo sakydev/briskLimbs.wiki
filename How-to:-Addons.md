@@ -89,14 +89,83 @@ $addons = new Addons();
 define('HELLOWORLD_CORE_PATH', __DIR__);
 define('HELLOWORLD_CORE_NAME', basename(HELLOWORLD_CORE_PATH));
 $pages = HELLOWORLD_CORE_NAME . '|pages';
-$menu = array(
-  'hello_world' => array(
-    'display_name' => 'HelloWorld',
-    'sub' => array(
-      'Edit Message' => $pages . '|edit.php'
-    )
-  )
+```
+This will initialise basic values for addon but won't be functional yet. Let's proceed to next step. 
+
+##### #4. Create `install.php`
+Since we need to save our welcome message in database, we'll need to create a new table on plugin installation. So go ahead and create a file `install.php` and paste following contents.
+
+```
+<?php
+
+global $database;
+$table = 'hello_world';
+$columns = array(
+    'id' => array('type' => 'int(1)', 'special' => 'primary'),
+    'message' => array('type' => 'text')
+  );
+
+$values = array(
+  array('message' => 'Welcome to this website')
 );
 
-$addons->addMenu($menu);
+$database->createTable($table, $columns);
+$database->insertMulti($table, $values);
+```
+This will create a very basic table with just one row and that's where our message will be stored. We are inserting a default welcome message at installation which can be modified later. Now if you go to `admin/addons/?list=all` you should see this addon listed there. If you install it, a new table will be created as well but we still won't be able to edit or display the message. Let's continue building. We're not far now. 
+
+##### #5. Create pages
+It is time to build our admin area pages. Create a directory `pages` and create two files `welcome.php` and `welcome.html`. Here `welcome.php` is the file that will handle fetching and updating of message while `welcome.html` will be used for displaying edit form.
+
+Page following code in `welcome.php`
+```
+<?php
+
+global $limbs;
+$addons = new Addons();
+
+if (isset($_POST['message'])) {
+	$limbs->database->where('id', 1);
+	$status = $limbs->database->update('hello_world', array('message' => $_POST['message']));
+	if ($status) {
+		$parameters['message'] = 'Message updated';
+	} else {
+		$parameters['errors'][] = 'Failed to update message';
+	}
+}
+
+$parameters['response'] = $limbs->database->getOne('hello_world');
+$parameters['_title'] = 'Edit Message';
+$parameters['mainSection'] = 'hello_world';
+$addons->display(HELLOWORLD_CORE_NAME, 'pages/welcome.html', $parameters);
+```
+Paste following code in `welcome.html`
+```
+{% extends 'layout.html' %}
+
+{% block content %}
+    
+<div class="content-wrapper bg-light">
+  <div class="col-12 grid-margin">
+    {% if message %}
+      <div class="alert alert-success">{{message}}</div>
+    {% endif %}
+
+    {% for error in _errors %}
+      <div class="alert alert-danger">{{error}}</div>
+    {% endfor %}
+    <div class="card">
+      <div class="card-body">
+        <h4 class="card-title">Edit Welcome Message</h4>
+        <form name="welcome-message" method="post">
+          <textarea name="message" placeholder="Your message here" class="form-control" rows="10">{{response.message}}</textarea>
+          <button type="submit" class="btn btn-gradient-primary">Save</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+        
+{% endblock %}
+
 ```
