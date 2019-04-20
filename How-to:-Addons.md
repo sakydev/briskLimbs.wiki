@@ -54,7 +54,8 @@ Now that you have basics under the belt, we are ready to get started with buildi
 - Display message via Hook
 - Display message via Trigger
 
-##### #1. The first thing we need to do is create a new directory under "addons" and name it "helloWorld". You can name it anything you like but let's stick with this tutorial. 
+##### #1. Create directory
+The first thing we need to do is create a new directory under "addons" and name it "helloWorld". You can name it anything you like but let's stick with this tutorial. 
 
 An addon is required to have a minimum of three files for it to function. These files are
 
@@ -62,7 +63,8 @@ An addon is required to have a minimum of three files for it to function. These 
 - mainfile.php: (in our case helloworld.php): file that will be required for addon to run
 - install.php: file that runs on installation to create database tables etc.
 
-##### #2. Now Go ahead and create `plugin.json`. This file contains core information of addon. Here is what our file is going to look like.
+##### #2. Create `plugin.json`
+Now Go ahead and create `plugin.json`. This file contains core information of addon. Here is what our file is going to look like.
 
 ```
 { 
