@@ -71,12 +71,32 @@ Now Go ahead and create `plugin.json`. This file contains core information of ad
   "name" : "hello_world",
   "display_name": "HelloWorld",
   "file": "helloworld.php",
-  "author": "Saqib Razzaq",
-  "autor_website": "https://github.com/saqirzzq",
-  "date": "2019, 03, 01",
-  "description": "This addon allows you to use dev tools",
-  "version": "0.1",
-  "state": "Beta"
+  "author": "Your name",
+  "autor_website": "https://your_website.com",
+  "date": "year, month, date",
+  "description": "This addon says hello to website users",
+  "version": "1.0",
+  "state": "Stable"
 }
 ```
 The required fields out of all these are `name`, `display_name` and `file`. 
+##### #3. Create `helloworld.php`
+Now create `helloworld.php` and paste following code in it.
+
+```
+$addons = new Addons();
+
+define('HELLOWORLD_CORE_PATH', __DIR__);
+define('HELLOWORLD_CORE_NAME', basename(HELLOWORLD_CORE_PATH));
+$pages = HELLOWORLD_CORE_NAME . '|pages';
+$menu = array(
+  'hello_world' => array(
+    'display_name' => 'HelloWorld',
+    'sub' => array(
+      'Edit Message' => $pages . '|edit.php'
+    )
+  )
+);
+
+$addons->addMenu($menu);
+```
