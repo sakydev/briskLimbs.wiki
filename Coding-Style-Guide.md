@@ -263,7 +263,7 @@ The reason why we use Twig templating engine is to keep backend and frontend com
 {% for video in videos %}
   Title is {{video.title}}
 {% endfor %}
-```
+
 // YES
 $videos = new Videos();
 $limbs->display('videos.html', array('results' => $videos->listFresh(12)));
