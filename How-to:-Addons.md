@@ -17,4 +17,64 @@ Addons are small bundles of functionality that can be added on top of BriskLimbs
 Hooks are functions that can be registered for using in Twig templates. Addon hooks are optional because BriskLimbs supports a global hook function "hook" for calling any PHP function in Twig templates but it is better if you manually register addon hooks for better code readability. Here is [how to register addon hook in BriskLimbs](https://github.com/briskLimbs/briskLimbs/wiki/Class:-Addons#addHook)
 
 ### Addon Triggers
+Addon triggers are location throughout BriskLimbs Skin where you can inject functionality directly from your Addon without making changes to skin files. You can also request values to be returned from these locations. These are currently supported locations.
+
+- admin_videos_actions_top
+- admin_videos_actions_bottom
+- admin_users_actions_bottom
+- admin_users_actions_top
+- user_videos_actions_top
+- user_videos_actions_bottom
+- head_start
+- head_end
+- navbar_before
+- navbar_after
+- body_before
+- body_after
+- footer_before
+- footer_after
+- footer_start
+- footer_end
+- all_sidebars_top
+- all_sidebars_bottom
+- watch_sidebar_top
+- watch_sidebar_bottom
+- browse_sidebar_top
+- browse_sidebar_bottom
+- channel_sidebar_top
+- channel_sidebar_bottom
+
+Here is [how to add addon trigger in BriskLimbs](https://github.com/briskLimbs/briskLimbs/wiki/Class:-Addons#addtrigger)
+
 ### HelloWorld Addon
+Now that you have basics under the belt, we are ready to get started with building a little addon of our own. Here is what this addon will have.
+
+- A database table to store welcome message
+- An admin menu which links to an admin page to update welcome message
+- Display message via Hook
+- Display message via Trigger
+
+##### #1. The first thing we need to do is create a new directory under "addons" and name it "helloWorld". You can name it anything you like but let's stick with this tutorial. 
+
+An addon is required to have a minimum of three files for it to function. These files are
+
+- plugin.json: core information of addon
+- mainfile.php: (in our case helloworld.php): file that will be required for addon to run
+- install.php: file that runs on installation to create database tables etc.
+
+##### #2. Now Go ahead and create `plugin.json`. This file contains core information of addon. Here is what our file is going to look like.
+
+```
+{ 
+  "name" : "hello_world",
+  "display_name": "HelloWorld",
+  "file": "helloworld.php",
+  "author": "Saqib Razzaq",
+  "autor_website": "https://github.com/saqirzzq",
+  "date": "2019, 03, 01",
+  "description": "This addon allows you to use dev tools",
+  "version": "0.1",
+  "state": "Beta"
+}
+```
+The required fields out of all these are `name`, `display_name` and `file`. 
