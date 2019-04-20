@@ -680,7 +680,7 @@ $videos->getState('5CGun_cSKF');
 List videos matching several dynamic parameters
 
 ##### Parameters
-###### [array] $parameters
+###### [array] $parameters [optional]
 An array of parameters to match videos against. This array can contain any of columns from 'videos' table. You can select values using =, >, >=, < or <= to have more control. 
 
 ##### Returns
