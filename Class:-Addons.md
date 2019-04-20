@@ -292,73 +292,175 @@ $addons->directory('tags_dip'); // /var/www/html/addons/tagsDip
 Update a single field of single addon
 
 ##### Parameters
+###### [string] $field
+Field to be updated
+
+###### [mixed] $value 
+New value to set
+
+###### [mixed] $identiferValue 
+Value to search addon by
+
+###### [string] $identifier [optional]
+Column to search against. If false then function will consider it name.
+
 ##### Returns
+Boolean depending on how update query went.
+
 ##### Examples
 ```
+// update addon display_name using name 
+$addons->setField('display_name', 'Black Crows', 'tags_dip', 'name');
 ```
 
 ### setFieldBulk
 update a single field of multiple addons
 
 ##### Parameters
+###### [string] $field
+Field to be updated
+
+###### [mixed] $value 
+New value to set
+
+###### [array] $identifierValueArray
+Value list to search addon by
+
+###### [string] $identifier [optional]
+Column to search against. If false then function will consider it names.
+
 ##### Returns
+Boolean depending on how update query went.
+
 ##### Examples
 ```
+// activate multiple addons
+$list= array('tags_dip', 'social_crow', 'developer_tools');
+$addons->setFieldBulk('status', 'active', $list, 'name');
 ```
 
 ### setFields
 update multiple fields of single video
 
 ##### Parameters
+###### [array] $fieldValueArray
+An assoc. array of field => value to update
+
+###### [mixed] $identiferValue
+Value to search addon by
+
+###### [string] $identifier [optional]
+Column to search values against. If false then function will consider it name.
+
 ##### Returns
+Boolean depending on status of update.
+
 ##### Examples
 ```
+// update author, version and description
+$details = array(
+    'author' => 'Drogon',
+    'version' => 2,
+    'description' => 'Breath fire and eat goats'
+);
+
+$addons->setFields($details, 'tags_dip', 'name');
 ```
 
 ### setFieldsBulk
 update multiple columns of multiple addons
 
 ##### Parameters
+###### [array] $fieldValueArray
+An assoc. array of field => value to update
+
+###### [mixed] $identiferValueArray
+List of values to search addons by
+
+###### [string] $identifier [optional]
+Column to search values against. If false then function will consider it names.
+
 ##### Returns
+Boolean depending on status of update.
+
 ##### Examples
 ```
+// activate multiple addons, set their version and change their author
+$fields = array(
+    'status' => 'active',
+    'version' => '10',
+    'author' => 'luca'
+);
+$list = array('tags_dip', 'social_crow', 'developer_tools');
+$addons->setFieldsBulk($fields, $list);
 ```
-
-
 ### activate
 Set addon state to active
 
 ##### Parameters
+###### [mixed] $video
+Name or id of addon to activate
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
 ```
+$addons->activate('tags_dip');
 ```
 
 ### bulkActivate
 Set addon state to active for multiple addons
 
 ##### Parameters
+###### [array] $addonsArray
+A list of addons to be activated
+
+###### [string] $identifier [optional]
+Column to match list against. If nothing is specified then it is considered 'name'.
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
 ```
+$list = array('tags_dip', 'social_crow', 'developer_tools');
+$addons->bulkActivate($list);
 ```
+
 
 ### deactivate
 Set addon state to inactive
 
 ##### Parameters
+###### [mixed] $video
+ID or name of addon to deactivate
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
 ```
+$addons->deactivate('tags_dip');
 ```
 
 ### bulkDeactivate
 Set addon state to inactive for multiple addons
 
 ##### Parameters
+###### [array] $videosArray
+A list of videos to be deactivated
+
+###### [string] $identifier [optional]
+Column to match list against. If nothing is specified then it is considered 'name'.
+
 ##### Returns
+Boolean depending on how request went
+
 ##### Examples
 ```
+$list = array(141532, 12411, 14245);
+$addons->bulkDeactivate($list, 'id');
 ```
 
 ### uninstall
