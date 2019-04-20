@@ -31,122 +31,122 @@ Addons class enables developers to build or enhance chunks of features which can
 - [url](#url)
 - [addTrigger](#addTrigger)
 
-###idle
+### idle
 ##### Parameters
 ##### Examples
 
-###count
+### count
 ##### Parameters
 ##### Examples
 
-###list
+### list
 ##### Parameters
 ##### Examples
 
-###exists
+### exists
 ##### Parameters
 ##### Examples
 
-###active
+### active
 ##### Parameters
 ##### Examples
 
-###inactive
+### inactive
 ##### Parameters
 ##### Examples
 
-###install
+### install
 ##### Parameters
 ##### Examples
 
-###get
+### get
 ##### Parameters
 ##### Examples
 
-###getField
+### getField
 ##### Parameters
 ##### Examples
 
-###getFields
+### getFields
 ##### Parameters
 ##### Examples
 
-###displayName
+### displayName
 ##### Parameters
 ##### Examples
 
-###version
+### version
 ##### Parameters
 ##### Examples
 
-###description
+### description
 ##### Parameters
 ##### Examples
 
-###author
+### author
 ##### Parameters
 ##### Examples
 
-###status
+### status
 ##### Parameters
 ##### Examples
 
-###directory
+### directory
 ##### Parameters
 ##### Examples
 
-###setField
+### setField
 ##### Parameters
 ##### Examples
 
-###setFields
+### setFields
 ##### Parameters
 ##### Examples
 
-###activate
+### activate
 ##### Parameters
 ##### Examples
 
-###bulkActivate
+### bulkActivate
 ##### Parameters
 ##### Examples
 
-###deactivate
+### deactivate
 ##### Parameters
 ##### Examples
 
-###bulkDeactivate
+### bulkDeactivate
 ##### Parameters
 ##### Examples
 
-###uninstall
+### uninstall
 ##### Parameters
 ##### Examples
 
-###bulkUninstall
+### bulkUninstall
 ##### Parameters
 ##### Examples
 
-###load
+### load
 ##### Parameters
 ##### Examples
 
-###addHook
+### addHook
 ##### Parameters
 ##### Examples
 
-###addMenu
+### addMenu
 ##### Parameters
 ##### Examples
 
-###display
+### display
 ##### Parameters
 ##### Examples
 
-###url
+### url
 ##### Parameters
 ##### Examples
 
-###addTrigger
+### addTrigger
 ##### Parameters
 ##### Examples
